@@ -32,10 +32,19 @@ I am studying Mechanical Engineering and plan to minor in sustainable energy sys
 ---
 
 ## Projects
-- **Project title**: Selander Center for Engineering Leadership Quest Project  
+- **Project**: Selander Center for Engineering Leadership Quest Project  
   *Year long leadership class with project to design a solution to a real world problem.*  
   -  Running a pilot program to increase outdoor access on Cornell's campus
   - Goal is to improve sense of self and confidence for students taking program and make it repeatable
+
+- **Project**: Cornell Concrete Canoe Project Team  
+*Build a concrete canoe to complete at the ASCE Upstate New York–Canada Student Symposium*  
+  - Lead 19 member team: responsible for recruiting, onboarding, task management. Train members in mold construction, experiment design principles, Ansys/CAD, SOPs, inventory, etc.
+  - Oversee safety lead: respirator fittings, maintaining SDS binder, and wet-sanding protocols
+  - Optimized 20-ft hull in Fusion 360 with in-curved gunwales for shorter paddlers; validating load cases in Ansys against hand calcs; building Python diff-eq race model of 3 hull designs
+  - Testing 5 release agents (NoxCrete, BioNox, fabrics) to improve demolding 
+  - Designing 3D-printed depth gauges in Fusion 360, improving thickness accuracy by 80%; redesigning hydration tent with auto-misting to hold 90% humidity for a week vs. 12-hour checks
+
   
 
 ---
