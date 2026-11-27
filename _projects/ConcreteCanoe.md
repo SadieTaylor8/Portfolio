@@ -18,6 +18,7 @@ As co-lead on the mold and analysis subteam I lead a team of 19 people and overs
 
 Safety is a core concern on Concrete Canoe. In addition to improved onboarding, expanding cleaning procedures, and stricter PPE requirements, we are using innovations to create a safer lab environment. This includes researching wet sanding, which will reduce particle counts in lab without giving up the benefits of a clean finish of our boat. To ease the construction of the mold we are building two optimized hot wire foam cutters, using information from last year and this fall’s testing to design a safer and more effective device. This will reduce time spent sanding, create a more cohesive mold, material waste, and limit dust particles in lab. We are expanding and rebuilding our hydration tent that is over 6 years old, adding an automated misting holds 90% humidity
 for a week instead of requiring checks every six hours. This expansion will add a door to our tent and increase airflow. The new magnetic tarp system will also enable the space to be completely open when not casting or curing, maximizing the lab space and increasing visibility. 
+
 ![Photo of old radio]({{ "/assets/images/depthgauge1.jpeg" | relative_url }}){: .inline-image-l width="25%"}
 ![Photo of old radio]({{ "/assets/images/depthgage3.jpeg" | relative_url }}){: .inline-image-l width="25%"}
 
