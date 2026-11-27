@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+{% assign about_name = page.name | default: site.name %}
+{% assign profile_image = page.profile_image | default: "/assets/images/profile-pic.jpg" %}
+
+<article class="aboutme">
+  {% if page.background_image %}
+    <div class="aboutme-cover-frame">
+      <img class="aboutme-cover"
+           src="{{ page.background_image | relative_url }}"
+           alt="{{ page.background_image_alt | default: '' | escape }}">
+    </div>
+  {% endif %}
+
+  <header class="aboutme-intro">
+    <img class="aboutme-portrait"
+         src="{{ profile_image | relative_url }}"
+         alt="{{ page.profile_image_alt | default: 'Profile photo' | escape }}">
+    <div>
+      <h1>{{ about_name | escape }}</h1>
+      {% if page.description %}<p class="lede">{{ page.description | escape }}</p>{% endif %}
+    </div>
+  </header>
+
+  <div class="aboutme-content">
+    {{ content }}
+  </div>
+</article>

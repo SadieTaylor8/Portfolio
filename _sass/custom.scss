@@ -151,7 +151,7 @@ main img {
 //  Header and footer
 // ---------------------------------------------------------------------------
 
-header {
+body > header {
   position: sticky;
   top: 0;
   z-index: 1020;
@@ -384,6 +384,53 @@ main {
   margin-bottom: $s-5;
 }
 
+// ---------------------------------------------------------------------------
+//  About Me page
+// ---------------------------------------------------------------------------
+
+.aboutme-cover-frame {
+  width: min(#{$wide}, 92vw);
+  aspect-ratio: 2.8263 / 1;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.aboutme-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.aboutme-intro {
+  width: min(#{$measure-cv}, 92vw);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: $s-4;
+  margin: $s-4 auto $s-5;
+}
+
+.aboutme-portrait {
+  width: 150px;
+  height: 150px;
+  flex: none;
+  object-fit: cover;
+  border: 5px solid $bg;
+  border-radius: 4px;
+  background: $surface;
+}
+
+.aboutme-intro h1 { margin: 0 0 $s-2; }
+.aboutme-intro .lede { margin: 0; }
+
+.aboutme-content {
+  margin-inline: -1in;
+}
+
 .back-link {
   display: inline-block;
   margin-top: $s-5;
@@ -455,6 +502,17 @@ main {
 
 @media (max-width: 576px) {
   .project-gallery { grid-template-columns: minmax(0, 1fr); }
+
+  .aboutme-content { margin-inline: 1rem; }
+
+  .aboutme-intro {
+    gap: $s-3;
+  }
+
+  .aboutme-portrait {
+    width: 112px;
+    height: 112px;
+  }
 
   .hero {
     flex-direction: column-reverse;
