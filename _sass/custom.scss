@@ -478,6 +478,123 @@ main {
   }
 }
 
+.moment-inertia-calc {
+  margin-bottom: 0;
+}
+
+.inertia-table-cropped {
+  clip-path: inset(15% 0 0 0);
+  margin-top: 0;
+}
+
+.givens-one {
+  width: 95%;
+  max-width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+  clip-path: inset(1% 0 0 0);
+}
+
+.givens-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(260px, 1.15fr);
+  gap: $s-5;
+  align-items: start;
+  margin: $s-4 0;
+}
+
+.givens-images {
+  display: grid;
+  gap: $s-3;
+}
+
+.givens-cropped,
+.givens-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.givens-cropped {
+  clip-path: inset(10% 1% 0 1%);
+}
+
+.givens-assumptions p {
+  margin-top: 0;
+}
+
+.givens-assumptions ul {
+  margin-bottom: 0;
+}
+
+.cross-section-tables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $s-4;
+  align-items: start;
+  margin: $s-4 0;
+}
+
+.cross-section-tables img {
+  display: block;
+  width: 166.6667%;
+  max-width: none;
+  height: auto;
+  border-radius: 4px;
+  clip-path: inset(0 40% 0 0);
+}
+
+.cross-section-tables > img:first-child {
+  clip-path: inset(1% 40% 0 0);
+}
+
+.cross-section-tables p {
+  margin: $s-3 0 0;
+}
+
+.member-weight-tables {
+  display: grid;
+  grid-template-columns: minmax(0, 60fr) minmax(0, 40fr);
+  gap: $s-4;
+  align-items: start;
+  margin: $s-4 0;
+}
+
+.member-weight-tables img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.joint-force-tables {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 0.0001%;
+  align-items: start;
+  width: 100%;
+  margin: $s-4 0;
+}
+
+.joint-force-tables img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  clip-path: inset(0 20% 0 0);
+}
+
+@media (max-width: 576px) {
+  .givens-layout,
+  .cross-section-tables,
+  .member-weight-tables,
+  .joint-force-tables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 // Code, as in the example project.
 .highlight {
   background-color: #2d2d2d;

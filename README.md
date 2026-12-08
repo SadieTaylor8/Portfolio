@@ -133,7 +133,7 @@ bundle install
 Then, to start the server:
 ```bash
 bundle
-```
+``` 
 
 Leave the server running while you work. Most edits appear as soon as you save the file and reload the page. Changes to `_config.yml` are the exception. To pick those up, click into the terminal and press ctrl-c to stop the server, then run the command again.
 
