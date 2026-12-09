@@ -45,13 +45,18 @@ I am studying Mechanical Engineering and plan to minor in sustainable energy sys
   - Testing 5 release agents (NoxCrete, BioNox, fabrics) to improve demolding 
   - Designing 3D-printed depth gauges in Fusion 360, improving thickness accuracy by 80%; redesigning hydration tent with auto-misting to hold 90% humidity for a week vs. 12-hour checks
 
-- **Project**: Truss design 
+- **Project**: Lighweight Pedestrian Footbridge Truss Design 
   *I designed a truss for a lightweight pedestrian footbridge across a narrow gorge.*  
   - Built and optimised a bridge using given specifications
   - Designed multiple iterations to compare member length, weight, stress, deflection, and buckling
   - Tested 3 different materials using material properties (density, yield strength, and the elastic modules)
 
-  
+  - **Project**: Automobile Air-Conditioning System Design 
+  *I analyzed a R-134a to R-1234yf conversion in an automobile air-conditioning system*  
+  - Modeled the system using thermodynamic principles
+  - Calculated the state properties
+  - Calculated R-1234yf performance metrics
+  - Compared R-1234yf system to R-134a baseline and gave recommendations 
 
   
 
@@ -80,7 +85,8 @@ I am studying Mechanical Engineering and plan to minor in sustainable energy sys
 - Nuclear is Clean Energy
 - Society of Women Engineers (Career development committee member)
 - Women's Club Rugby (Match Secretary)
-- Women's Club Ice Hockey  
+- Women's Club Ice Hockey 
+- Instructor for Cornell Outdoor Education  
 
 
 ---
