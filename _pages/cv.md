@@ -45,6 +45,14 @@ I am studying Mechanical Engineering and plan to minor in sustainable energy sys
   - Testing 5 release agents (NoxCrete, BioNox, fabrics) to improve demolding 
   - Designing 3D-printed depth gauges in Fusion 360, improving thickness accuracy by 80%; redesigning hydration tent with auto-misting to hold 90% humidity for a week vs. 12-hour checks
 
+- **Project**: Truss design 
+  *I designed a truss for a lightweight pedestrian footbridge across a narrow gorge.*  
+  - Built and optimised a bridge using given specifications
+  - Designed multiple iterations to compare member length, weight, stress, deflection, and buckling
+  - Tested 3 different materials using material properties (density, yield strength, and the elastic modules)
+
+  
+
   
 
 ---
