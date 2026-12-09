@@ -83,7 +83,7 @@ Once you have pages of your own, **delete the example pages**, and delete the pi
 For more advanced formatting, see the [Jekyll Markdown documentation](https://jekyllrb.com/docs/markdown/).
 
 ### CV
-- Replace `assets/CV.pdf` with your own CV as a PDF.
+- Replace `assets/PDFs/CV.pdf` with your own CV as a PDF.
 - The example text in `_pages/cv.md` is yours to edit or delete, if you just want a PDF CV.
 
 > ⚠️ **Privacy Notice:** Your CV becomes a public file on the web, so take out your home address and phone number before you commit it. Replacing the file later does not undo this: every version you have ever committed stays in your repository's history, where anyone can still read it.
@@ -132,7 +132,7 @@ bundle install
 
 Then, to start the server:
 ```bash
-bundle
+bundle exec jeykll serve
 ``` 
 
 Leave the server running while you work. Most edits appear as soon as you save the file and reload the page. Changes to `_config.yml` are the exception. To pick those up, click into the terminal and press ctrl-c to stop the server, then run the command again.
